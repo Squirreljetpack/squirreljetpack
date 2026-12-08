@@ -16,7 +16,7 @@ Some productivity, dev and system tools:
 3. [obsidian-show-stuffs](https://github.com/Squirreljetpack/obsidian-show-stuffs)
 
 ## Pi
-1. [pi-copy-clear](https://github.com/Squirreljetpack/pi-copy-clear)
+1. [pi-actions](https://github.com/Squirreljetpack/pi-actions)
 2. [pi-show-stuffs](https://github.com/Squirreljetpack/pi-show-stuffs)
 3. [pi-wayfinder](https://github.com/Squirreljetpack/pi-wayfinder)
 
